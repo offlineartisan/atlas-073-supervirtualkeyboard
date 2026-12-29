@@ -1,10 +1,16 @@
 # atlas-073-supervirtualkeyboard
 
-Microtonal piano-layout MIDI keyboard plugin
+**Split keyboard** · Perform microtonal chords with pressure and slide.
+
+![Atlas 073 Split keyboard CLAP editor with Divisions, Span, Pressure and Glide controls](docs/screenshot.png)
+
+[More in MIDI and tuning](https://github.com/offlineartisan/gedk-atlas#midi-and-tuning) · [Browse all 150 plugins](https://github.com/offlineartisan/gedk-atlas)
 
 ## Background
 
 Built from [vsicurella/SuperVirtualKeyboard](https://github.com/vsicurella/SuperVirtualKeyboard) (Unlicense) as a real-time stereo CLAP plugin (Sampler / MIDI / Utility) with an embedded software-rendered Arcade Phosphor UI, ported to pure Rust DSP using [GEDK](https://github.com/offlineartisan/gedk).
+
+Upstream project description — Microtonal piano-layout MIDI keyboard plugin
 
 ## Download (Linux & macOS CLAP)
 
